@@ -1,17 +1,17 @@
 ## ### # This wiki documents the what/why/how of everything about DataGirls. From our vision、mission、core values、team members、principles、SOP of everything single piece of work.  
 
-使命
+1. 使命
 
-愿景
+1. 愿景
 
-价值观
+1. 价值观
 
-成员
+1. 成员
 
-工作原则
+1. 工作原则
 
-SOP
+1. SOP
 
-客户
+1. 客户
 
-合作伙伴
+1. 合作机构
